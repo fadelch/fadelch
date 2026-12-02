@@ -110,7 +110,7 @@
 <div align="left">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=fadelch&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=fadelch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
     height="180"
     alt="GitHub Stats"
   />
@@ -126,7 +126,7 @@
 <div align="left">
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadelch&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=fadelch&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
     height="180"
     alt="Most Used Languages"
   />
