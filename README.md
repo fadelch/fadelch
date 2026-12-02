@@ -109,11 +109,11 @@
 
 <div align="left">
 
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=fadelch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    height="180"
-    alt="GitHub Stats"
-  />
+<img
+  src="https://github-stats-extended.vercel.app/api?username=fadelch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide_rank=true"
+  height="180"
+  alt="GitHub Stats"
+/>
 
 </div>
 
